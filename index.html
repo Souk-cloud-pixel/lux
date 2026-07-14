@@ -3,305 +3,215 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fashionera by Haitam — Vêtements mode | Rabat, Salé</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Lux Accessoirs — Sacs, Portefeuilles & Accessoires Premium | Casablanca</title>
+  <meta name="description" content="Lux Accessoirs — Sacs, Portefeuilles & Accessoires Premium. Livraison partout au Maroc. Commandez sur WhatsApp.">
+  <meta name="keywords" content="sacs, portefeuilles, accessoires, maroc, casablanca, luxe, maroquinerie">
+  <meta property="og:title" content="Lux Accessoirs — Sacs, Portefeuilles & Accessoires Premium">
+  <meta property="og:description" content="Livraison partout au Maroc 🚚">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <div class="whatsapp-float">
-    <a href="https://wa.me/212774626755" target="_blank">
-      <i class="fab fa-whatsapp"></i>
-    </a>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <span>🚚 Livraison 24h partout au Maroc</span>
   </div>
 
-  <nav class="navbar">
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
     <div class="container">
       <a href="#" class="logo">
-        <span class="logo-text">FASHIONERA <span class="thin">by Haitam</span></span>
+        <div class="logo-icon">S</div>
+        <div class="logo-text">
+          <span class="logo-main">LUX</span>
+          <span class="logo-sub">Accessoires</span>
+        </div>
       </a>
       <div class="nav-toggle" id="navToggle">
         <span></span><span></span><span></span>
       </div>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#accueil" class="active">Accueil</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#collection">Collection</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+      <div class="nav-links" id="navLinks">
+        <a href="#accueil" class="active">Accueil</a>
+        <a href="#products">Produits</a>
+        <a href="#shipping">Livraison</a>
+        <a href="#contact">Contact</a>
+        <a href="https://www.instagram.com/lux__accessoirs?igsh=MThvenFnazhnb3dqcQ%3D%3D&utm_source=qr" target="_blank" class="nav-social"><i class="fab fa-instagram"></i></a>
+        <a href="https://vt.tiktok.com/ZSXr4wKEU/" target="_blank" class="nav-social"><i class="fab fa-tiktok"></i></a>
+        <a href="https://wa.me/212780460572" target="_blank" class="nav-wa"><i class="fab fa-whatsapp"></i> 0780460572</a>
+      </div>
     </div>
   </nav>
 
+  <!-- Hero -->
   <section class="hero" id="accueil">
-    <div class="hero-bg" style="background-image: url('img-1.jpg');"></div>
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <p class="hero-loc">Av. Moulay Rachid, Sale — Rabat</p>
-      <h1>FASHIONERA <span class="thin">by Haitam</span></h1>
-      <p class="hero-tagline">Livraison partout au Maroc</p>
-      <div class="hero-btns">
-        <a href="#collection" class="btn btn-primary">Decouvrir</a>
-        <a href="tel:0774626755" class="btn btn-outline">0774-626755</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="ribbon">
+    <div class="hero-bg"></div>
     <div class="container">
-      <div class="ribbon-grid">
-        <div class="ribbon-item">
-          <i class="fas fa-map-marker-alt"></i>
-          <span>Av. Moulay Rachid, Sale, Rabat</span>
-        </div>
-        <div class="ribbon-item">
-          <i class="fas fa-phone-alt"></i>
-          <span><a href="tel:0774626755">0774-626755</a></span>
-        </div>
-        <div class="ribbon-item">
-          <i class="fab fa-whatsapp"></i>
-          <span><a href="https://wa.me/212612118042">0612-118042</a> / <a href="https://wa.me/212774626755">0774-626755</a></span>
-        </div>
-        <div class="ribbon-item">
-          <i class="fas fa-truck"></i>
-          <span>Livraison partout au Maroc</span>
+      <div class="hero-content fade-in-up">
+        <div class="hero-badge">📍 Casablanca</div>
+        <h1>LUX</h1>
+        <p class="hero-sub">Portefeuilles · Sacs · Accessoires Premium</p>
+        <p class="hero-desc">🚚 Livraison 24h partout au Maroc | 💵 Paiement à la livraison</p>
+        <div class="hero-btns">
+          <a href="#products" class="btn btn-dark"><i class="fas fa-shopping-bag"></i> Découvrir</a>
+          <a href="https://wa.me/212780460572?text=Bonjour%20Lux Accessoirs%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20produits" target="_blank" class="btn btn-outline"><i class="fab fa-whatsapp"></i> Commander</a>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="about">
+  <!-- Features -->
+  <section class="features">
     <div class="container">
-      <div class="section-title">
-        <span class="subtitle">About</span>
-        <h2>FASHIONERA <span class="thin">by Haitam</span></h2>
-        <div class="divider"></div>
-      </div>
-      <div class="about-content">
-        <div class="about-image-wrapper">
-          <div class="about-image">
-            <img src="img-2.jpg" alt="Fashionera by Haitam">
-          </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🚚</div>
+          <h4>Livraison partout</h4>
+          <p>Partout au Maroc 🇲🇦</p>
         </div>
-        <div class="about-text">
-          <p class="about-lead">Votre destination mode a Rabat et Sale</p>
-          <p>Fashionera by Haitam vous propose une selection de vetements tendance pour homme et femme. Decouvrez nos collections au cœur de Sale, avenue Moulay Rachid.</p>
-          <p>Nous livrons partout au Maroc. Commandez par telephone ou WhatsApp et recevez vos articles chez vous.</p>
-          <div class="about-specs">
-            <div class="about-spec">
-              <i class="fas fa-tshirt"></i>
-              <div>
-                <h4>Mode Homme & Femme</h4>
-                <p>Vetements tendance pour tous les styles</p>
-              </div>
-            </div>
-            <div class="about-spec">
-              <i class="fas fa-truck"></i>
-              <div>
-                <h4>Livraison Maroc</h4>
-                <p>Partout au Maroc, rapide et securise</p>
-              </div>
-            </div>
-            <div class="about-spec">
-              <i class="fab fa-whatsapp"></i>
-              <div>
-                <h4>Commande facile</h4>
-                <p>Par WhatsApp ou telephone</p>
-              </div>
-            </div>
-          </div>
+        <div class="feature-card">
+          <div class="feature-icon">💵</div>
+          <h4>Paiement à la livraison</h4>
+          <p>Payez en recevant votre colis</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">✨</div>
+          <h4>Qualité Premium</h4>
+          <p>Matériaux haut de gamme</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💬</div>
+          <h4>WhatsApp</h4>
+          <p>0780460572</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section alt-bg" id="collection">
+  <!-- Products -->
+  <section class="section" id="products">
     <div class="container">
-      <div class="section-title">
-        <span class="subtitle">Collection</span>
-        <h2>Nos <span class="thin">Collections</span></h2>
-        <div class="divider"></div>
+      <div class="filters">
+        <button class="cat-filter active" data-cat="all" onclick="filterProducts('all')">Tous</button>
+        <button class="cat-filter" data-cat="homme" onclick="filterProducts('homme')">👔 Sacs Homme</button>
+        <button class="cat-filter" data-cat="femme" onclick="filterProducts('femme')">👛 Sacs Femme</button>
+        <button class="cat-filter" data-cat="wallets" onclick="filterProducts('wallets')">Portefeuilles</button>
+        <button class="cat-filter" data-cat="accessories" onclick="filterProducts('accessories')">Accessoires</button>
       </div>
-      <div class="products-grid">
-        <div class="product-card">
-          <div class="product-img">
-            <img src="img-3.jpg" alt="Collection">
-          </div>
-          <div class="product-info">
-            <h3>Nouvelle arrivee</h3>
-            <p>Decouvrez les dernieres tendances</p>
-          </div>
-        </div>
-        <div class="product-card">
-          <div class="product-img">
-            <img src="img-4.jpg" alt="Collection">
-          </div>
-          <div class="product-info">
-            <h3>Mode Homme</h3>
-            <p>Vetements et accessoires pour homme</p>
-          </div>
-        </div>
-        <div class="product-card">
-          <div class="product-img">
-            <img src="img-5.jpg" alt="Collection">
-          </div>
-          <div class="product-info">
-            <h3>Mode Femme</h3>
-            <p>Vetements et accessoires pour femme</p>
-          </div>
-        </div>
-        <div class="product-card">
-          <div class="product-img">
-            <img src="img-6.jpg" alt="Collection">
-          </div>
-          <div class="product-info">
-            <h3>Accessoires</h3>
-            <p>Sacs, ceintures, chaussures et plus</p>
-          </div>
-        </div>
-        <div class="product-card">
-          <div class="product-img">
-            <img src="img-1.jpg" alt="Collection">
-          </div>
-          <div class="product-info">
-            <h3>Collection Saison</h3>
-            <p>Les must-have de la saison</p>
-          </div>
-        </div>
-        <div class="product-card">
-          <div class="product-img">
-            <img src="img-2.jpg" alt="Collection">
-          </div>
-          <div class="product-info">
-            <h3>Soldes & Promos</h3>
-            <p>Bon plans et reductions</p>
-          </div>
-        </div>
+      <div class="products-grid" id="productsGrid">
       </div>
     </div>
   </section>
 
-  <section class="section cta-section">
+  <!-- Shipping -->
+  <section class="section bg-cream" id="shipping">
     <div class="container">
-      <div class="cta-box">
-        <h2>Commandez maintenant</h2>
-        <p>Livraison partout au Maroc — Appelez ou envoyez un WhatsApp</p>
-        <div class="cta-btns">
-          <a href="tel:0774626755" class="btn btn-primary">
-            <i class="fas fa-phone-alt"></i> 0774-626755
-          </a>
-          <a href="https://wa.me/212612118042" class="btn btn-outline">
-            <i class="fab fa-whatsapp"></i> 0612-118042
-          </a>
-          <a href="https://wa.me/212774626755" class="btn btn-outline">
-            <i class="fab fa-whatsapp"></i> 0774-626755
-          </a>
-        </div>
+      <div class="shipping-card">
+        <h2>🚚 Livraison</h2>
+        <p class="shipping-note">Livraison en 24h partout au Maroc 🇲🇦</p>
+        <p class="shipping-delay">⏱ Livraison en 24h partout au Maroc</p>
+        <p class="shipping-address">📍 Casablanca</p>
       </div>
     </div>
   </section>
 
+  <!-- Contact -->
   <section class="section" id="contact">
     <div class="container">
-      <div class="section-title">
-        <span class="subtitle">Contact</span>
-        <h2>Contactez <span class="thin">nous</span></h2>
+      <div class="section-header">
+        <h2>Contactez-nous</h2>
         <div class="divider"></div>
       </div>
-      <div class="contact-wrap">
-        <div class="contact-info">
-          <div class="contact-item">
-            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
-            <div>
-              <h4>Adresse</h4>
-              <p>Av. Moulay Rachid, Sale 11000, Rabat 10000</p>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
-            <div>
-              <h4>Telephone</h4>
-              <p><a href="tel:0774626755">0774-626755</a></p>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
-            <div>
-              <h4>WhatsApp</h4>
-              <p><a href="https://wa.me/212612118042">0612-118042</a> / <a href="https://wa.me/212774626755">0774-626755</a></p>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon"><i class="fas fa-truck"></i></div>
-            <div>
-              <h4>Livraison</h4>
-              <p>Partout au Maroc — rapide et securise</p>
-            </div>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <span class="contact-icon">📞</span>
+          <div>
+            <h4>Téléphone</h4>
+            <a href="tel:0780460572">0780460572</a>
           </div>
         </div>
-        <div class="contact-form-wrapper">
-          <form class="contact-form" id="contactForm">
-            <h3>Passez votre commande</h3>
-            <div class="form-row">
-              <input type="text" placeholder="Votre nom" required>
-              <input type="tel" placeholder="Votre telephone" required>
-            </div>
-            <div class="form-row">
-              <input type="text" placeholder="Ville de livraison" required>
-              <select>
-                <option>Mode Homme</option>
-                <option>Mode Femme</option>
-                <option>Accessoires</option>
-                <option>Autre</option>
-              </select>
-            </div>
-            <textarea rows="4" placeholder="Votre commande (article, taille, couleur...)" required></textarea>
-            <button type="submit" class="btn btn-primary">
-              <i class="fas fa-paper-plane"></i> Commander
-            </button>
-          </form>
+        <div class="contact-item">
+          <span class="contact-icon">📍</span>
+          <div>
+            <h4>Adresse</h4>
+            <p>Casablanca, Maroc</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">💬</span>
+          <div>
+            <h4>WhatsApp</h4>
+            <a href="https://wa.me/212780460572" target="_blank">0780460572</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon"><i class="fab fa-instagram"></i></span>
+          <div>
+            <h4>Instagram</h4>
+            <a href="https://www.instagram.com/lux__accessoirs?igsh=MThvenFnazhnb3dqcQ%3D%3D&utm_source=qr" target="_blank">@lux__accessoirs</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon"><i class="fab fa-tiktok"></i></span>
+          <div>
+            <h4>TikTok</h4>
+            <a href="https://vt.tiktok.com/ZSXr4wKEU/" target="_blank">@lux__accessoirs</a>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- Footer -->
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <h3>FASHIONERA <span class="thin">by Haitam</span></h3>
-          <p>Mode Homme & Femme — Livraison partout au Maroc</p>
-          <p>Av. Moulay Rachid, Sale 11000, Rabat 10000</p>
-          <p class="footer-addr"><a href="tel:0774626755">0774-626755</a></p>
+          <div class="footer-logo">
+            <div class="footer-logo-icon">S</div>
+            <div>
+              <h3>LUX</h3>
+              <p>Accessoires Premium</p>
+            </div>
+          </div>
+          <p class="footer-desc">Portefeuilles, sacs et accessoires premium au Maroc. Qualité et élégance.</p>
         </div>
         <div class="footer-links">
           <h4>Liens</h4>
           <a href="#accueil">Accueil</a>
-          <a href="#about">About</a>
-          <a href="#collection">Collection</a>
+          <a href="#products">Produits</a>
+          <a href="#shipping">Livraison</a>
           <a href="#contact">Contact</a>
         </div>
         <div class="footer-links">
-          <h4>Contact</h4>
-          <a href="tel:0774626755">0774-626755</a>
-          <a href="https://wa.me/212612118042">0612-118042</a>
-          <a href="https://wa.me/212774626755">0774-626755</a>
+          <h4>Catégories</h4>
+          <a href="#products">Sacs</a>
+          <a href="#products">Portefeuilles</a>
+          <a href="#products">Accessoires</a>
         </div>
-        <div class="footer-social">
-          <h4>Suivez-nous</h4>
-          <div class="social-icons">
-            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>📞 <a href="tel:0780460572">0780460572</a></p>
+          <p>📍 Casablanca, Maroc</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/lux__accessoirs?igsh=MThvenFnazhnb3dqcQ%3D%3D&utm_source=qr" target="_blank" class="footer-social-link"><i class="fab fa-instagram"></i></a>
+            <a href="https://vt.tiktok.com/ZSXr4wKEU/" target="_blank" class="footer-social-link"><i class="fab fa-tiktok"></i></a>
+            <a href="https://wa.me/212780460572" target="_blank" class="footer-social-link"><i class="fab fa-whatsapp"></i></a>
           </div>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2026 Fashionera by Haitam — Tous droits reserves</p>
+        <p>🚚 Livraison 24h partout au Maroc</p>
+        <p>© 2026 Lux Accessoirs — Tous droits réservés</p>
       </div>
     </div>
   </footer>
+
+  <a href="https://wa.me/212780460572" target="_blank" class="wa-float" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
 
   <script src="script.js"></script>
 </body>
